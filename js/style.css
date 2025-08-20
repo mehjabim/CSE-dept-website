@@ -1,0 +1,17 @@
+/* Custom CSS */
+body {
+  scroll-behavior: smooth;
+}
+
+header {
+  background: url("images/banner.jpg") center/cover no-repeat;
+}
+
+.card img {
+  height: 250px;
+  object-fit: cover;
+}
+
+footer {
+  font-size: 14px;
+}
